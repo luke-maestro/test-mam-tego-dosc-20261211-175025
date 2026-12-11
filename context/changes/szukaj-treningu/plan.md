@@ -89,4 +89,4 @@ Zmienia układ: nie
 
 #### Automated
 
-- [x] 2.1 Starter i linia w CLAUDE.md
+- [x] 2.1 Starter i linia w CLAUDE.md — faa219e
