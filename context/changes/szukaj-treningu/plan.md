@@ -82,11 +82,11 @@ Zmienia układ: nie
 
 #### Automated
 
-- [x] 1.1 Strona z polem szukania i filtrem
-- [x] 1.2 Testy kroków scenariusza
+- [x] 1.1 Strona z polem szukania i filtrem — 0c143a5
+- [x] 1.2 Testy kroków scenariusza — 0c143a5
 
 ### Phase 2: Starter sprawdzenia na żywo
 
 #### Automated
 
-- [ ] 2.1 Starter i linia w CLAUDE.md
+- [x] 2.1 Starter i linia w CLAUDE.md
