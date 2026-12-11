@@ -9,10 +9,23 @@ export const TRENINGI = [
   { data: "2026-12-10", rodzaj: "rower", minuty: 55 },
 ];
 
-export function strona(treningi) {
-  const wiersze = treningi.map((t) => `<li>${t.data} · ${t.rodzaj} · ${t.minuty} min</li>`).join("");
+const ENCJE = { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" };
+
+function osloniete(tekst) {
+  return String(tekst).replace(/[&<>"']/g, (znak) => ENCJE[znak]);
+}
+
+const FORMULARZ = `<form method="get" action="/"><label>Rodzaj treningu <input type="search" name="rodzaj"></label> ` +
+  `<button type="submit">Szukaj</button></form>`;
+
+export function strona(treningi, rodzaj = "") {
+  const slowo = String(rodzaj).trim();
+  const wybrane = slowo ? treningi.filter((t) => t.rodzaj.toLowerCase() === slowo.toLowerCase()) : treningi;
+  const wiersze = wybrane.map((t) => `<li>${t.data} · ${t.rodzaj} · ${t.minuty} min</li>`).join("");
+  const opis = slowo ? `<p>Szukasz: ${osloniete(slowo)}</p>` : "";
+  const brak = slowo && !wybrane.length ? `<p>Brak treningów rodzaju: ${osloniete(slowo)}</p>` : "";
   return `<!doctype html><html lang="pl"><meta charset="utf-8"><title>Dziennik treningów</title>` +
-    `<h1>Dziennik treningów</h1><ul id="treningi">${wiersze}</ul></html>`;
+    `<h1>Dziennik treningów</h1>${FORMULARZ}${opis}${brak}<ul id="treningi">${wiersze}</ul></html>`;
 }
 
 const WAZNOSC_S = 600;
@@ -58,7 +71,7 @@ export default {
     }
     if (!robot && !(await wazny(sekret, ciasteczko(request)))) return BRAK();
     if (url.pathname === "/") {
-      return html(strona(TRENINGI));
+      return html(strona(TRENINGI, url.searchParams.get("rodzaj") || ""));
     }
     return BRAK();
   },

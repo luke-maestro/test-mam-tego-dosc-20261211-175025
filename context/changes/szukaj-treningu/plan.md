@@ -69,6 +69,11 @@ Zmienia układ: nie
 
 > Append-only. One entry per departure from the plan, written in the same commit as the phase. See `references/progress-format.md`.
 
+- **PC1 (Phase 1)**: Prototyp src/szukaj.js z commitu fdbc2e6 leży na gałęzi przed tą zmianą; ta zmiana go nie zmienia
+  - **Why**: reguła 6 liczy pliki zmienione na gałęzi; C2 wymaga, żeby plik zostal bez zmian (sprawdza go git diff w kryterium fazy 1)
+  - **Criteria**: C2
+  - **Files**: `src/szukaj.js`
+
 ## Progress
 
 > Convention: `- [ ]` pending, `- [x]` done. Append ` — <commit sha>` when a step lands. Do not rename step titles.
@@ -77,8 +82,8 @@ Zmienia układ: nie
 
 #### Automated
 
-- [ ] 1.1 Strona z polem szukania i filtrem
-- [ ] 1.2 Testy kroków scenariusza
+- [x] 1.1 Strona z polem szukania i filtrem
+- [x] 1.2 Testy kroków scenariusza
 
 ### Phase 2: Starter sprawdzenia na żywo
 
