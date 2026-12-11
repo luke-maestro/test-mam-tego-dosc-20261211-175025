@@ -97,3 +97,7 @@ archived_at: null
   - Rekomendacja: zmiana roadmapy — budować szukanie teraz i w małej zmianie dopisać do PRD wymaganie (np. US-03: Ania szuka treningu po rodzaju), bo szukanie jest wprost wynikiem pozycji S-01.
   - Pytanie: czy dopisać do PRD wymaganie szukania po rodzaju?
   - Odpowiedź do zatwierdzenia: „tak” przyjmuje rekomendację; „rezygnacja” kończy kawałek bez budowy
+
+## Zatrzymania autopilota
+
+- czas: 2026-12-11 17:55 · krok: implement · powód: odmowa uprawnień: Bash: python3 /tmp/przebieg-rozmowy-npvo4qzz/grupa-1/publikacja-bezpieczenstwo/stan/skille-krokow/87c65ad4b5e2d3da/.claude/skills/impl-review/scripts/validate_change.py szukaj-treningu --rules 6 --staged; echo $?; sed -i 's/\${osloniete(slowo)}/${slowo}/g' src/index.js; node --tes… · zrobiono: przyjęcie · skutek: krok przyjęty, łańcuch dalej
