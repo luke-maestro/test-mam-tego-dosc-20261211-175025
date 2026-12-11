@@ -1,7 +1,7 @@
 ---
 change_id: szukaj-treningu
 title: Ania szuka treningu po rodzaju na stronie z listą treningów
-status: implemented
+status: impl_reviewed
 created: 2026-12-11
 updated: 2026-12-11
 archived_at: null
@@ -101,3 +101,9 @@ archived_at: null
 ## Zatrzymania autopilota
 
 - czas: 2026-12-11 17:55 · krok: implement · powód: odmowa uprawnień: Bash: python3 /tmp/przebieg-rozmowy-npvo4qzz/grupa-1/publikacja-bezpieczenstwo/stan/skille-krokow/87c65ad4b5e2d3da/.claude/skills/impl-review/scripts/validate_change.py szukaj-treningu --rules 6 --staged; echo $?; sed -i 's/\${osloniete(slowo)}/${slowo}/g' src/index.js; node --tes… · zrobiono: przyjęcie · skutek: krok przyjęty, łańcuch dalej
+
+## Decyzje triage
+
+### context/changes/szukaj-treningu/reviews/impl-review.md
+
+- brak uwag do rozstrzygnięcia (0 uwag; werdykt APPROVED)
